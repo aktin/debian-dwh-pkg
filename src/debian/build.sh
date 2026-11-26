@@ -98,7 +98,7 @@ download_and_copy_dwh_j2ee() {
   if [[ -f "${DIR_DOWNLOADS}/${ear_file}" ]]; then
     echo "Using cached DWH EAR"
   else
-    mvn dependency:get -DremoteRepositories="https://www.aktin.org/software/repo/" -Dartifact="org.aktin.dwh:dwh-j2ee:${AKTIN_DWH_VERSION}:ear"
+    mvn dependency:get -DremoteRepositories="https://www.na-register.de/software/repo/" -Dartifact="org.aktin.dwh:dwh-j2ee:${AKTIN_DWH_VERSION}:ear"
     # dirty
     cp ~/".m2/repository/org/aktin/dwh/dwh-j2ee/${AKTIN_DWH_VERSION}/${ear_file}" "${DIR_DOWNLOADS}"
   fi
